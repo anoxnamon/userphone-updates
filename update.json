@@ -7,8 +7,8 @@
   "buttons": [
     { "text": "تحميل التحديث", "url": "https://github.com/anoxnamon/userphone-updates/releases/latest" }
   ],
-  "show_when": "home",
-  "max_shows": 5,
+  "show_when": "open",
+  "max_shows": 2,
   "close_countdown": 5,
   "auto_close": false
 }
