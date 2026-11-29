@@ -1,13 +1,13 @@
 {
   "version": "1",
-  "id": "update-1",
+  "id": "update-2",
   "title": "تحديث جديد لـ UserPhone",
   "message": "تسريع جلب الكروت والبحث الفوري، ودعم راوترات long-term، وتحسينات كثيرة.",
   "image": "https://i.postimg.cc/SsTkpX8y/20260329-134650.jpg",
   "buttons": [
     { "text": "تحميل التحديث", "url": "https://github.com/anoxnamon/userphone-updates/releases/latest" }
   ],
-  "show_when": "open",
+  "show_when": "home",
   "max_shows": 20,
   "close_countdown": 5,
   "auto_close": false
