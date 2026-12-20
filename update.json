@@ -8,7 +8,7 @@
     { "text": "اضغط هنا لتحميل التحديث الجديد مباشرة", "url": "https://github.com/anoxnamon/userphone-releases/releases/download/v0.1/app-debug.apk" }
   ],
   "show_when": "home",
-  "max_shows": 20,
+  "max_shows": 5,
   "close_countdown": 5,
-  "auto_close": false
+  "auto_close": true
 }
