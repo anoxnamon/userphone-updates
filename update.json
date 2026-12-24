@@ -11,7 +11,7 @@
   "buttons": [
     {
       "text": "اضغط هنا لتحميل التحديث الجديد مباشرة",
-      "url": "https://github.com/anoxnamon/userphone-releases/releases/latest"
+      "url": "https://github.com/anoxnamon/userphone-releases/releases/download/v1.1/app-debug.apk"
     }
   ]
 }
