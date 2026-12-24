@@ -1,14 +1,17 @@
 {
-  "version": "0",
-  "id": "update-1",
-  "title": "قم بالضغط على تحميل التحديث وقم بتثبيته ",
-  "message": "تحديث جديد اصلاح مشاكل حفظ التقارير , اضافة ميزة الدخول المباشر لأجهزة البث , تعديل تصميم القوالب واضافة تاريخ الطباعة والرقم التسلسلي وتثبيت الرمز وتحسين النوافذ عند الادخال , وتحديد هوامش الصفحة , والمزيد قم بالتحديث الآن ",
-  "image": "",
-  "buttons": [
-    { "text": "اضغط هنا لتحميل التحديث الجديد مباشرة", "url": "https://github.com/anoxnamon/userphone-releases/releases/download/0.1fix/app-debug.apk" }
-  ],
-  "show_when": "home",
+  "id": "update-v1.1",
+  "version": "1.1",
+  "title": "تحديث جديد متاح — يوزر فون v1.1",
+  "message": "تحديث كبير يتضمن: نافذة النظام المتكاملة (السكربتات، الجدولة التلقائية، ملفات الراوتر والنسخ الاحتياطي عبر FTP، خدمات IP)، أشرطة مساحة التخزين، تنظيف النسخ القديمة بمراجعة يدوية، وتحسين الثيم الفاتح والمظلم.",
+  "show_when": "open",
   "max_shows": 5,
-  "close_countdown": 5,
-  "auto_close": false
+  "close_countdown": 0,
+  "auto_close": false,
+  "apk_url": "https://github.com/anoxnamon/userphone-releases/releases/download/v1.1/app-debug.apk",
+  "buttons": [
+    {
+      "text": "اضغط هنا لتحميل التحديث الجديد مباشرة",
+      "url": "https://github.com/anoxnamon/userphone-releases/releases/latest"
+    }
+  ]
 }
